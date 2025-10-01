@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">2 praktikos darbas</string>
+    <string-array name="count_options">
+        <item>Sentences</item>
+        <item>Words</item>
+        <item>Chars</item>
+        <item>Numbers</item>
+    </string-array>
+</resources>
